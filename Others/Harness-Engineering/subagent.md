@@ -26,3 +26,20 @@ self-preference bias 문제 -> subagent 여러 책임/역할을 나눠서 일을
 - 이러한 과정때문에 간단한 작업은 비효율적이다. 저런 시퀀스를 모두 해야하기 때문이다.
 - 전부 맡기거나 전부 직접하는것은 최악! 
 - 처음부터 여섯 에이전트로 시작하기보다는 필요에 의해 하나씩 추가해보자!
+
+
+Quiz
+? What needs to be defined first in the test-first pattern before implementing the functionality? 
+-> feature pass criteria and failure cases
+
+? What pattern should be applied in Claude code to mitigate its own preference bias?
+-> using the subagent pattern => can effectively mitigate self-preference bias through context isolation and role specific worker definitions 
+
+? How should model tiers be applied when expanding subagents to optimize token costs?
+-> Applied differentials depending on the nature of the work
+
+? What are the decisive trade-off criteria when calling a subagent?
+-> costs incurred and task size => analyze the additional cost, task size and context dependence to determine whether to delegate.
+
+? What is the primary goal of subagent expansion strategy presented in the given note?
+-> Parallel procession conditions and incremental ddexpansion
